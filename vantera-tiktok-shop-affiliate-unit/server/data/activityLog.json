@@ -1,5 +1,19 @@
 [
   {
+    "id": "log_1796136586811_wndh",
+    "timestamp": "2026-12-01T14:49:46.811Z",
+    "kind": "SYSTEM",
+    "agentId": null,
+    "message": "Unit in pausa — nessun agente eseguito questo ciclo."
+  },
+  {
+    "id": "log_1796136586811_p974",
+    "timestamp": "2026-12-01T14:49:46.811Z",
+    "kind": "HEARTBEAT",
+    "agentId": null,
+    "message": "Cycle started"
+  },
+  {
     "id": "log_1796082037323_ldpv",
     "timestamp": "2026-11-30T23:40:37.323Z",
     "kind": "SYSTEM",
@@ -6981,20 +6995,6 @@
   {
     "id": "log_1789499492447_17lf",
     "timestamp": "2026-09-15T19:11:32.447Z",
-    "kind": "HEARTBEAT",
-    "agentId": null,
-    "message": "Cycle started"
-  },
-  {
-    "id": "log_1789498301829_9jcy",
-    "timestamp": "2026-09-15T18:51:41.829Z",
-    "kind": "SYSTEM",
-    "agentId": null,
-    "message": "Unit in pausa — nessun agente eseguito questo ciclo."
-  },
-  {
-    "id": "log_1789498301829_l29k",
-    "timestamp": "2026-09-15T18:51:41.829Z",
     "kind": "HEARTBEAT",
     "agentId": null,
     "message": "Cycle started"
